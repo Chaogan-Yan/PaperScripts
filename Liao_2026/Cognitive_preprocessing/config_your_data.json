@@ -1,0 +1,106 @@
+{
+  "notice": "The file paths, sheet names, and column names in this configuration are example placeholders that still need verification; they are not recovered project settings.",
+  "tasks": {
+    "SST": {
+      "input": "data/SST.xlsx",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "StimDisplay.ACC",
+        "rt": "StimDisplay.RT",
+        "trial_type": "TaskType"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "values": {
+        "go": [
+          "Response"
+        ],
+        "stop": [
+          "StopSignal"
+        ]
+      },
+      "sheet": "Sheet1",
+      "mapping_status": "Example field mapping; not yet verified against the original Phase III files. Run --inspect before editing."
+    },
+    "WCST": {
+      "input": "data/WCST.xlsx",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "Stimulus.ACC",
+        "rt": "Stimulus.RT"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "wcst_error_columns_are_trial_flags": false,
+      "sheet": "Sheet1",
+      "mapping_status": "Example field mapping; not yet verified against the original Phase III files. Run --inspect before editing."
+    },
+    "ENB": {
+      "input": "data/ENB.xlsx",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "Stim.ACC",
+        "rt": "Stim.RT",
+        "block": "BlockType",
+        "stim": "StimType"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "values": {
+        "two_back": [
+          "2-Back"
+        ],
+        "negative_face": [
+          "NegFace"
+        ]
+      },
+      "sheet": "Sheet1",
+      "mapping_status": "Example field mapping; not yet verified against the original Phase III files. Run --inspect before editing."
+    },
+    "RecMEm": {
+      "input": "data/RecMEm.xlsx",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "Stim.ACC[Block]",
+        "rt": "Stim.RT[Block]",
+        "stim": "StimType[Block]"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "values": {
+        "negative_face": [
+          "NegFace"
+        ],
+        "neutral_face": [
+          "NeutFace"
+        ]
+      },
+      "sheet": "Sheet1",
+      "mapping_status": "Example field mapping; not yet verified against the original Phase III files. Run --inspect before editing."
+    }
+  }
+}

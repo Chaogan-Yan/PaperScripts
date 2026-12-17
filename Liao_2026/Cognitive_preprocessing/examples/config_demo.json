@@ -1,0 +1,104 @@
+{
+  "data_status": "All values are synthetic demonstration data, not real participants",
+  "tasks": {
+    "SST": {
+      "input": "SST_synthetic.csv",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "ACC",
+        "rt": "RT",
+        "trial_type": "TaskType"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "values": {
+        "go": [
+          "Go"
+        ],
+        "stop": [
+          "Stop"
+        ]
+      }
+    },
+    "WCST": {
+      "input": "WCST_synthetic.csv",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "ACC",
+        "rt": "RT",
+        "perseverative_error": "PE",
+        "nonperseverative_error": "NPE"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "wcst_error_columns_are_trial_flags": true
+    },
+    "ENB": {
+      "input": "ENB_synthetic.csv",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "ACC",
+        "rt": "RT",
+        "block": "BlockType",
+        "stim": "StimType"
+      },
+      "rt_unit": "ms",
+      "row_filters": {},
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "values": {
+        "two_back": [
+          "2-Back"
+        ],
+        "negative_face": [
+          "NegFace"
+        ]
+      }
+    },
+    "RecMEm": {
+      "input": "RecMEm_synthetic.csv",
+      "columns": {
+        "subject": "Subject",
+        "session": "Session",
+        "acc": "ACC",
+        "rt": "RT",
+        "stim": "StimType"
+      },
+      "rt_unit": "ms",
+      "row_filters": {
+        "Phase": [
+          "recognition"
+        ]
+      },
+      "rt_policy": {
+        "min_rt_ms": null,
+        "max_rt_ms": null
+      },
+      "allow_trailing_summary_rows": false,
+      "values": {
+        "negative_face": [
+          "NegFace"
+        ],
+        "neutral_face": [
+          "NeutFace"
+        ]
+      }
+    }
+  }
+}

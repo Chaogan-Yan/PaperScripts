@@ -1,0 +1,65 @@
+{
+  "test_data": "synthetic only; no Mindful or TMS participant data used",
+  "core": "/workspace/scratch/ecc036be96d8/cognitive_four_tasks/behavior_core.py",
+  "n_checks": 10,
+  "n_passed": 10,
+  "checks": [
+    {
+      "check": "independent_rt_pools",
+      "status": "passed",
+      "detail": {
+        "n_all_kept": 21,
+        "n_correct_kept": 20
+      }
+    },
+    {
+      "check": "single_3sd_pass",
+      "status": "passed",
+      "detail": "1000 ms remains after 2000 ms is removed: no iterative trimming"
+    },
+    {
+      "check": "bounds_inclusive",
+      "status": "passed",
+      "detail": {
+        "lower": 700,
+        "upper": 1300,
+        "retained": 19
+      }
+    },
+    {
+      "check": "sst_go_stop_semantics",
+      "status": "passed",
+      "detail": "Stop success 0 retained for accuracy; failed-stop RT isolated; contradictory positive-success RT flagged"
+    },
+    {
+      "check": "invalid_rt_keeps_accuracy",
+      "status": "passed",
+      "detail": "All six remain in ACC denominator; only 500 ms retained in RT"
+    },
+    {
+      "check": "missing_acc_refused",
+      "status": "passed",
+      "detail": "Missing, nonbinary and text ACC require explicit correction/mapping"
+    },
+    {
+      "check": "empty_singleton_zero_sd",
+      "status": "passed",
+      "detail": "No correct RT -> NaN; singleton and constant RT retained"
+    },
+    {
+      "check": "subject_session_isolation",
+      "status": "passed",
+      "detail": "Subjects and sessions have independent thresholds"
+    },
+    {
+      "check": "independent_condition_views",
+      "status": "passed",
+      "detail": "ENB/RecMEm subgroup trimming independent of pooled views"
+    },
+    {
+      "check": "explicit_filters_units",
+      "status": "passed",
+      "detail": "Explicit practice filter and seconds-to-ms conversion work"
+    }
+  ]
+}

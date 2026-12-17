@@ -1,0 +1,41 @@
+{
+  "task": "WCST",
+  "source_file": "/workspace/scratch/ecc036be96d8/upload/WCST_错误率_bySubject_bySession(1).xlsx",
+  "source_sha256": "bcd99d6eb32c4e511b2aa7d7d0d64c6821f182e36334e1255e5fe5dc79b364c2",
+  "source_sheet": "Sheet1",
+  "input_granularity": "已计算错误率的被试×测次汇总宽表",
+  "input_columns": [
+    "Subject",
+    "保守型错误率_S1",
+    "保守型错误率_S2",
+    "非保守型错误率_S1",
+    "非保守型错误率_S2"
+  ],
+  "n_rows_loaded": 29,
+  "n_empty_rows_ignored": 0,
+  "n_subjects": 29,
+  "n_subject_session_rows": 58,
+  "sessions": [
+    1,
+    2
+  ],
+  "rate_scale": "小数比例 0..1",
+  "numeric_text_values_converted": 1,
+  "error_category_labels": [
+    "保守型错误率",
+    "非保守型错误率"
+  ],
+  "source_summary_rates_recomputed_from_trials": false,
+  "trial_denominator_verified": false,
+  "reaction_time_available": false,
+  "sd_filter_recoverable_from_summary": false,
+  "derived_accuracy_enabled": false,
+  "derived_accuracy_assumption": null,
+  "derived_accuracy_column": null,
+  "limitations": [
+    "两类错误沿用原表中文名称；表内没有错误分类的操作定义。",
+    "没有从比例反推错误个数、试次数或固定分母。",
+    "没有产生或填补反应时，也没有执行或反推 ±3 SD 剔除。",
+    "默认不把两类错误率之和认定为全部错误率，也不推算正确率。"
+  ]
+}

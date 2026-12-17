@@ -1,0 +1,13 @@
+{
+  "data": "explicitly synthetic, not historical trial data",
+  "cli_all_four_tasks": "passed",
+  "subject_session_groups_per_task": 4,
+  "checked": [
+    "SST 30 Go / 20 Stop, ACC denominators",
+    "independent RT pools: means 429 and 428 ms",
+    "stop success 0.9; failed stop RT 390 ms",
+    "WCST accuracy 0.8 and two error rates 0.1",
+    "ENB 2back 48 trials and 39 correct",
+    "RecMEm recognition-only 64 trials and 48 correct"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": "2026-12-01-reconstruction",
+  "tasks_confirmed_by_user": [
+    "SST",
+    "WCST",
+    "ENB",
+    "RecMEm"
+  ],
+  "original_source_code_recovered": false,
+  "original_tms_trial_files_recovered": false,
+  "verified_user_input": "WCST error-rate summary: 29 subjects x 2 sessions, 116 source rates",
+  "wcst_summary_byte_identical_copies": true,
+  "trial_computation_validation": "synthetic-only independent checks and four-task CLI",
+  "old_mindful_results_are_validation_for_this_tms_project": false,
+  "rt_population_historically_confirmed": false,
+  "outputs_rt_pools": [
+    "all responded trials with finite RT > 0",
+    "correct responded trials with finite RT > 0"
+  ],
+  "sd_rule_this_implementation": {
+    "grouping": "subject x session x current view conditions",
+    "ddof": 1,
+    "n_sd": 3,
+    "passes": 1,
+    "min_rt_ms": null,
+    "max_rt_ms": null
+  },
+  "column_mapping_example_is_verified": false,
+  "project_identity_reference": {
+    "file": "75c4c061-6bba-47aa-b592-19e9e66a2d4b.docx",
+    "library_file_id": "libfile_697659943990819197b88e538b46bd71",
+    "scope": "The document identifies the Xinhua Phase III TMS project; it does not validate any raw task table."
+  },
+  "sst_reference": {
+    "doi": "10.7554/eLife.46323",
+    "url": "https://elifesciences.org/articles/46323",
+    "scope": "Observed failed-stop RT is distinct from estimated SSRT."
+  }
+}

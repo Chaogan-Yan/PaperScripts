@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "filename": "WCST_错误率_bySubject_bySession(1).xlsx",
+      "sha256": "bcd99d6eb32c4e511b2aa7d7d0d64c6821f182e36334e1255e5fe5dc79b364c2",
+      "size_bytes": 10072
+    },
+    {
+      "filename": "WCST_错误率_bySubject_bySession(1)(1).xlsx",
+      "sha256": "bcd99d6eb32c4e511b2aa7d7d0d64c6821f182e36334e1255e5fe5dc79b364c2",
+      "size_bytes": 10072
+    }
+  ],
+  "byte_identical": true,
+  "conclusions": {
+    "granularity": "Subject-level wide summary, two sessions; not trial-level.",
+    "n_subjects": 29,
+    "n_subject_session_pairs": 58,
+    "contains_trial_rt": false,
+    "contains_mean_rt": false,
+    "contains_trial_counts": false,
+    "contains_error_counts": false,
+    "contains_trial_acc": false,
+    "contains_correct_response_or_response": false,
+    "contains_code_or_preprocessing_rules": false,
+    "error_labels": "Preserve the original source labels verbatim as data provenance; the workbook does not define their coding or prove that they correspond to perseverative/non-perseverative errors.",
+    "rate_scale": "Stored decimal ratios 0..1, not 0..100 percentage values; cells have General format. One ratio B2 is stored as text and parses numerically.",
+    "accuracy_relationship": "Accuracy = 1 - (component1 + component2) is valid only if both rates use the same total-valid-trial denominator and their error categories are disjoint and exhaustive. These assumptions are not established by the workbook. Do not report such derived accuracy as verified.",
+    "sd_filter_recoverability": "No RT observations, threshold parameters, or exclusion flags are included; the workbook cannot establish or reproduce any +/-3 SD RT exclusion.",
+    "reconstruction_requirements": [
+      "Original trial-level WCST table",
+      "Subject/session and trial identity",
+      "Trial correctness or actual response plus trial-specific correct answer/rule",
+      "Reaction time and time unit",
+      "Definition and denominator of each error category",
+      "Practice/trial eligibility and RT exclusion rules"
+    ],
+    "what_can_be_done_now": "Validate and reshape the existing error-rate summary into long form without inventing trial counts, accuracy, RT or error coding."
+  },
+  "script_validation": {
+    "checks_passed": [
+      "actual_input_29_subjects_58_rows",
+      "all_116_rates_match_source",
+      "default_no_accuracy_or_rt",
+      "source_sha_unchanged",
+      "reject_percent_20_as_ratio",
+      "reject_missing_rate",
+      "reject_duplicate_subject",
+      "reject_missing_column",
+      "conditional_accuracy_requires_explicit_flag"
+    ],
+    "n_subjects": 29,
+    "n_long_rows": 58,
+    "n_original_rates_checked": 116,
+    "default_output_columns": [
+      "Subject",
+      "Session",
+      "保守型错误率",
+      "非保守型错误率"
+    ],
+    "default_accuracy_derived": false,
+    "reaction_time_generated": false
+  }
+}

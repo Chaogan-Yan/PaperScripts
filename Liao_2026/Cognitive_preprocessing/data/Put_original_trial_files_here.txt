@@ -1,0 +1,3 @@
+Place SST.xlsx, WCST.xlsx, ENB.xlsx, and RecMEm.xlsx here, or edit the input paths in the configuration directly.
+The uploaded WCST error-rate summary cannot replace the trial-level WCST table.
+First run python run_all_preprocessing.py --inspect your_file.xlsx to inspect the fields, then edit config_your_data.json.
